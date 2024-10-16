@@ -1,7 +1,6 @@
-Para ganar en este juego tienes que conseguir encontrar todos los fósiles colocado aleatoriamente en el tablero.
-La manera en que calculamos los puntos finales es la siguiente:
+Per guanyar en aquest joc has d'aconseguir trobar tots els fòssils col·locat aleatòriament al tauler. La manera com calculem els punts finals és la següent:
 
-* Se suman 10 puntos por hueso encontrado.
-* Si encuentras el fósil entero se suman 15.
-* Si llevas una racha de 2 o más huesos encontrados, se irán sumando 2 puntos a la puntuación.
-* Cada 3 fallos seguidos, se restaran 2 puntos.
+* Se sumen 10 punts per os trobat.
+* Si trobes el fòssil sencer se sumen 15.
+* Si portes una ratxa de 2 o més ossos trobats, s'aniran sumant 2 punts a la puntuació.
+* Cada 3 errors seguits, es restaran 2 punts.
