@@ -1,1 +1,1 @@
-Welcome to the Proyecto wiki!
+Bienvenido a nuestro proyecto de hundir la flota, es algo diferente ya que tratamos con fósiles en lugar de barcos pero la idea del juego es la misma.
