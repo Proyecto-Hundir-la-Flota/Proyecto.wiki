@@ -12,9 +12,7 @@ La primera parada en aquesta aventura! A la **Pàgina d'inici**, podràs:
 - Accedir al **Rànquing de Paleontòlegs** 🏆 per veure qui són els més prestigiosos.
 - Iniciar una nova excavació fent clic al botó de **"Començar Joc"** 🕹️.
 
-<p align="center">
-  <img src="./images/main_page.png" alt="Imatge 1: Pantalla d'Inici" width="600"/>
-</p>
+![main_page](https://github.com/user-attachments/assets/c4e5e4e9-0019-4448-9976-c32caa85d1f0)
 
 ### 2. Pàgina de Joc
 Aquí és on comença la veritable acció! En la **Pàgina de Joc** podràs:
@@ -25,24 +23,18 @@ Aquí és on comença la veritable acció! En la **Pàgina de Joc** podràs:
 - Consultar quins **ossos segueixen ocults** sota terra i planificar la teva pròxima jugada.
 - Seguir una **descripció detallada** 🧐 que et guiarà per obtenir el màxim de **fama** i optimitzar les teves accions.
 
-<p align="center">
-  <img src="./images/Game_screen.png" alt="Imatge 2: Pantalla de Joc" width="600"/>
-</p>
+![Game_screen](https://github.com/user-attachments/assets/e0a506c5-fea0-4bee-9195-a661fbc9557f)
 
 Una vegada hagis guanyat, apareixerà una finestra on hauràs d'introduir el teu nom per guardar-lo i així poder aparèixer al **Rànquing de Paleontòlegs**. A més, en pantalla, a la part inferior dreta, apareixerà un botó que et permetrà dirigir-te al rànquing directament des de la pàgina de joc.
 
-<p align="center">
-  <img src="./images/win_alert.png" alt="Imatge Win: Finestra de win" width="300"/>
-</p>
+![win_alert](https://github.com/user-attachments/assets/471dcb36-646f-4954-8445-aef3dbf5aef5)
 
 ### 3. Rànquing de Paleontòlegs
 Aquesta és la pàgina dels campions! En el **Rànquing de Paleontòlegs** podràs:
 - Veure el **rànquing** amb els paleontòlegs més famosos 🥇 i amb més fama acumulada.
 - Comprovar si el teu nom ha arribat a les primeres posicions! 🦕🎉
 
-<p align="center">
-  <img src="./images/Ranquing.png" alt="Imatge 3: Rànquing de Paleontòlegs" width="600"/>
-</p>
+![Ranquing](https://github.com/user-attachments/assets/7e5f4976-412a-4386-b208-cccec4c2a343)
 
 ---
 
@@ -50,6 +42,4 @@ Aquesta és la pàgina dels campions! En el **Rànquing de Paleontòlegs** podr�
 
 A continuació, es mostra un **diagrama general** del wireframe del joc, incloent les relacions entre les diferents pàgines i els botons:
 
-<p align="center">
-  <img src="./images/wireframe_general.png" alt="Diagrama General del Wireframe"/>
-</p>
+![wireframe_general](https://github.com/user-attachments/assets/c1fbac31-697b-47b4-b450-f036645157af)
