@@ -6,7 +6,7 @@ El disseny d'**Excavació Juràssica** segueix una estètica **rústica i terros
 
 La paleta de colors se centra en tonalitats càlides i terroses, per reflectir l'entorn d'una excavació arqueològica:
 
-- **Color de fons**: <span style="background-color:#ede0d4; border-radius: 10px; padding: 2px 10px; color: #232323;">#ede0d4</span> - Un to suau que emula la pols i la terra.
+- **Color de fons**: <span style="background-color:#ede0d4; border-radius: 10px; padding: 2px 10px; color: #232323;">#ede0d4</span> - Un to suau que emula la pols i la terra. ![image](https://github.com/user-attachments/assets/c8255ab5-24da-4647-8095-c2d6e8da793e)
 - **Color dels títols**: <span style="background-color:#ede0d4; border-radius: 10px; padding: 2px 10px; color: #232323;">#ede0d4</span> - Utilitza el mateix to que el fons, donant una sensació d'integració amb la terra.
 - **Divs primaris**: <span style="background-color:#C39570; border-radius: 10px; padding: 2px 10px; color: black;">#C39570</span> - Tons de marró per a les àrees informatives principals.
 - **Divs secundaris**: <span style="background-color:#f5ddbd; border-radius: 10px; padding: 2px 10px; color: #232323;">#f5ddbd</span> - Una variació més clara per donar profunditat als contenidors informatius.
