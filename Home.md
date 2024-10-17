@@ -1,1 +1,1 @@
-Bienvenido a nuestro proyecto de hundir la flota, es algo diferente ya que tratamos con fósiles en lugar de barcos pero la idea del juego es la misma.
+Benvingut al nostre projecte d'enfonsar la flota, és una cosa diferent ja que tractem amb fòssils en lloc de vaixells però la idea del joc és la mateixa.
