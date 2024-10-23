@@ -6,6 +6,7 @@ Per guanyar en aquest joc has d'aconseguir trobar tots els fòssils col·locat a
 * Si trobes el fòssil sencer se sumen 15.
 * Si portes una ratxa de 2 o més ossos trobats, s'aniran sumant 2 punts a la puntuació.
 * Cada 3 errors seguits, es restaran 2 punts.
+* Al guanyar la partida es sumen 200 punts.
 
 ## Bonus de temps
 
