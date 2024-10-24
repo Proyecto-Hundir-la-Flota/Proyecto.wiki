@@ -18,6 +18,8 @@ La paleta de colors se centra en tonalitats càlides i terroses, per reflectir l
 - **Botons**: <span style="background-color:#703722; border-radius: 10px; padding: 2px 10px; color: white;">#703722</span> - Els botons són transparents, però el text i els bordes utilitzen aquest marró profund. Al fer hover, el fons es torna d'aquest color amb text en blanc. ![image](https://github.com/user-attachments/assets/a528b2fb-be40-4e52-a696-8b3765ce68bf)
 - **Cinta del títol**: <span style="background-color:#513f36; border-radius: 10px; padding: 2px 10px; color: white;">#513f36</span> - Un marró grisenc utilitzat com a fons per al títol, semblant a la cinta de paper. ![image](https://github.com/user-attachments/assets/9bdce342-6924-4497-b379-7213bf289b57)
 - **Color del text**: <span style="background-color:#232323; border-radius: 10px; color: white; padding: 2px 10px;">#232323</span> - Un gris fosc que assegura la llegibilitat. ![image](https://github.com/user-attachments/assets/a925cc23-24fc-40f3-9fa7-82b2dd041996)
+-- **Advertiment**: #d8b411 - Un groc potent que realça en el tauler quan s'aquesta cavant una cel·la. ![image](https://github.com/user-attachments/assets/0bb9df09-7297-42bd-bc5a-12369abf2b56)
+
 
 ### ✒️ Tipografia
 
