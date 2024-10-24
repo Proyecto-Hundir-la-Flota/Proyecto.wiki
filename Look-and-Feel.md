@@ -48,7 +48,15 @@ Per completar l'estètica rústica, es fa servir una única **imatge de fons** e
 A més, es fan servir **icones SVG** de **[Font Awesome](https://fontawesome.com)** per millorar la interactivitat i fer que la navegació per la web sigui més intuïtiva. Aquests icones proporcionen pistes visuals que guien l'usuari a través de les diferents opcions disponibles.
 
 #### 🌅 Imatge de Fons
+- **Landing Page**
 ![landing_page_bg](https://github.com/user-attachments/assets/f22d69c3-e779-4312-9f83-75efc76594f7)
+
+- **Win Page**
+![result_page_win_bg](https://github.com/user-attachments/assets/761bbaf2-1939-4598-bde8-319c32fff48a)
+
+- **Lose Page**
+![result_page_lose_bg](https://github.com/user-attachments/assets/f15923b9-bafd-40f0-9c8f-d90915a2e381)
+
 
 #### 🌟 Icones Utilitzats
 Els següents icones **SVG** de **[Font Awesome](https://fontawesome.com)** es fan servir per millorar la interactivitat dels botons i proporcionar una millor experiència d'usuari:
