@@ -57,6 +57,8 @@ Els següents icones **SVG** de **[Font Awesome](https://fontawesome.com)** es f
 - **Botó de Rànquing**: `<i class="fa-solid fa-ranking-star"></i>`
 - **Botó de Tornar**: `<i class="fa-solid fa-chevron-left"></i>`
 - **Botó d'Avançar**: `<i class="fa-solid fa-chevron-right"></i>`
+- **Botó de Guardar**: `<i class="fa-solid fa-floppy-disk"></i>`
+- **Botó de Opcions**: `<i class="fa-solid fa-gear"></i>`
 
 A més, s'utilitza un **SVG** amb forma de **dinosaure** 🦖 per decorar els títols de les pàgines de **Rànquing** i **Joc**, aportant un toc temàtic que reforça l'ambient d'excavació i paleontologia del joc.
 
